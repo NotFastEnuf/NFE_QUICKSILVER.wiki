@@ -1,0 +1,1 @@
+The osd menu is accessed by performing a RIGHT-RIGHT-RIGHT "stick gesture" on the ROLL/PITCH stick.
