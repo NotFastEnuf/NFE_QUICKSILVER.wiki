@@ -8,6 +8,6 @@
 
 ## OSD
 
-## MOTOR
+## Motor
 
 ## State
