@@ -3,6 +3,7 @@
 **[Quick start Guide](https://github.com/NotFastEnuf/NFE_QUICKSILVER/wiki/2.--Quick-Start-Guide)**
   * [Download and Install the QS_Configurator](https://github.com/NotFastEnuf/NFE_QUICKSILVER/wiki/2.--Quick-Start-Guide#download-and-install-the-qs_configurator)
   * [Flashing a Hex File](https://github.com/NotFastEnuf/NFE_QUICKSILVER/wiki/2.--Quick-Start-Guide#flashing-a-hex-file)
+  * [Video Tutorial](https://youtu.be/8GxPwAuPvwY)
 
 **[Configuring Quicksilver via USB](https://github.com/NotFastEnuf/NFE_QUICKSILVER/wiki/3.--USB-Configuring-Quicksilver)**
   * [Profile](https://github.com/NotFastEnuf/NFE_QUICKSILVER/wiki/3.--USB-Configuring-Quicksilver#profile)
