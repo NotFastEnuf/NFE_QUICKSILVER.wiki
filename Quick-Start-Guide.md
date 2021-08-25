@@ -21,7 +21,7 @@ Select the _Source_ from which you want to retrieve a hex file to flash.  NFE_QU
 
 Next select the version (_Release_) to flash - make sure the hex file version is compatible with the gui version you are using by checking the release notes [here](https://github.com/NotFastEnuf/NFE_QUICKSILVER/releases).  
 
-Finally, select a _Target_ file which matches your hardware.  If you don't know which file to flash, make sure to ask [here](https://discord.gg/V7dsXM4Dd7), and get advice from someone experienced with the firmware.
+Finally, select a _Target_ file which matches your hardware.  If you don't know which file to flash, make sure to ask [here](https://discord.gg/V7dsXM4Dd7), and get advice from someone experienced with the firmware.  The naming convention for hex files is target_name.motor_type.receiver_type.  Receiver types with names like frsky or redpine are onboard spi connected receivers, and serial refers to any serial receiver connected to a uart.
 ![](https://cdn.discordapp.com/attachments/877236134063767644/877255353593638942/unknown.png)
 
 Select the **FLASH** button to initiate the flashing process.  Progress bars will appear as the flashing process is performed and a feedback will be displayed in the upper right hand corner when complete
